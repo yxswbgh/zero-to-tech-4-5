@@ -18,3 +18,7 @@ dist/
 *.log
 .env*
 backend/.venv
+
+#第一行忽略所有层级的 __pycache__ 目录；第二行忽略项目各处的 .pyc、.pyo、.pyd 这几类 Python 生成文件。
+backend/__pycache__/
+*.py[cod]
